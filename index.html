@@ -1795,17 +1795,17 @@ html{font-size:14px}body{font-family:var(--font);background:var(--bg-alt);color:
       <div><label class="modal-lbl">File</label><div class="modal-status info" id="commit-file-name">1204_AFO_EA_Impact_KPI___cACV_Territory_Analyzer_Ops_updated.xlsx</div></div>
       <div><label class="modal-lbl">Validation</label><div class="modal-status ok" id="commit-validation">✓ Both required tabs found</div></div>
       <div><label class="modal-lbl">Dashboard Preview</label><div class="modal-status ok" id="commit-preview">✓ Parsed — Fixed: 299 accounts, Dynamic: 410 accounts. Dashboard refreshed!</div></div>
-      <div id="commit-gh-section" style="display:none">
+      <div id="commit-gh-section" style="display: none;">
         <label class="modal-lbl">GitHub Commit</label>
-        <div class="modal-status" id="commit-gh-status"></div>
-        <div class="progress-bar-bg"><div class="progress-bar-fg" id="commit-progress" style="width:0%"></div></div>
-        <a class="commit-url" id="commit-url" href="#" target="_blank" rel="noopener" style="display:none"></a>
+        <div class="modal-status ok" id="commit-gh-status">✓ Committed! SHA: d0df211. GitHub Pages will update in ~1 min.</div>
+        <div class="progress-bar-bg"><div class="progress-bar-fg" id="commit-progress" style="width: 100%;"></div></div>
+        <a class="commit-url" id="commit-url" href="https://github.com/cathyz0916/Impact-KPI-Production/commit/d0df21181a8166100b7f1f0fc0c4061de4d2212f" target="_blank" rel="noopener" style="display: none;">View commit on GitHub ↗</a>
       </div>
       <div class="modal-note">After upload the dashboard refreshes immediately in your browser.<br>Click <strong>Commit to GitHub</strong> to persist the data so all visitors see it after reload.</div>
     </div>
     <div class="modal-footer">
       <button class="btn-secondary" onclick="closeModal('commit-modal')">Close</button>
-      <button class="btn-primary" id="commit-gh-btn" onclick="doCommitToGitHub()" style="display:none">
+      <button class="btn-primary" id="commit-gh-btn" onclick="doCommitToGitHub()" style="display: none;">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
           <polyline points="16 3 21 3 21 8"></polyline><line x1="4" y1="20" x2="21" y2="3"></line>
           <polyline points="21 16 21 21 16 21"></polyline><line x1="15" y1="15" x2="21" y2="21"></line>
@@ -1880,7 +1880,7 @@ html{font-size:14px}body{font-family:var(--font);background:var(--bg-alt);color:
 </div>
 
 <!-- Toast -->
-<div class="toast hidden" id="toast">Admin access granted</div>
+<div class="toast hidden" id="toast">✓ Dashboard committed to GitHub!</div>
 <div class="ctrl">
   <div class="ctrl-row ctrl-row-flt">
     <div class="flt-wrap">
